@@ -1,0 +1,12 @@
+# clara-dev63 local ignores (f6c309)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.mypy_cache/
+coverage.xml
